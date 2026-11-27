@@ -61,6 +61,14 @@ arduino-cli compile --fqbn esp32:esp32:esp32c3 firmware/ServoUSBPWM
 arduino-cli upload  --fqbn esp32:esp32:esp32c3 -p COM3 firmware/ServoUSBPWM
 ```
 
+### 3. Скрипт для Windows
+
+```powershell
+.\flash.ps1
+```
+
+Сам найдёт плату, соберёт и зальёт. Подробнее — [docs/FLASH.md](docs/FLASH.md).
+
 ## Как пользоваться
 
 1. Подайте питание на плату и серву.
@@ -111,6 +119,8 @@ docs/images/web-interface.png   скриншот интерфейса
 docs/images/wiring.png          схема подключения
 docs/HISTORY.md                 как проект до этого дошёл
 docs/PROTOCOL.md                описание HTTP API
+docs/FLASH.md                   прошивка одной командой
+flash.ps1                       скрипт сборки и заливки
 ```
 
 ## Известные ограничения
